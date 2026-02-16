@@ -1,0 +1,23 @@
+# Credentials
+kalshi-private-key.pem
+kalshi-creds.json
+email-creds.json
+google-chat.json
+.env
+.env.local
+
+# Node
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# OpenClaw
+.openclaw/workspace-state.json
+employees/*.json
+assignments/*.json

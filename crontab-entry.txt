@@ -1,0 +1,8 @@
+# OpenClaw Heartbeat Cron Job
+# Add this to crontab with: crontab -e
+
+# Run heartbeat every 5 minutes
+*/5 * * * * /home/openclaw/.openclaw/workspace/heartbeat.sh
+
+# Alternative: Simple curl ping (if no script needed)
+# */5 * * * * curl -s http://localhost:18789/status > /dev/null 2>&1
